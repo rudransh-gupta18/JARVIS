@@ -1,0 +1,29 @@
+{
+    "personal": {
+        "name": "Rudransh",
+        "birthday": "18 May"
+    },
+
+    "preferences": {
+        "programming_language": "Python"
+    },
+
+    "projects": {
+        "current_project": "Jarvis AI"
+    },
+
+    "career": {
+        "goal": "become a software engineer"
+    },
+
+    "important_dates": {},
+
+    "technology": {},
+
+    "studies": {},
+
+    "notes": [
+        "User is building a personal AI assistant.",
+        "User likes a Jarvis-style personality."
+    ]
+}
