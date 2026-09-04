@@ -1,0 +1,70 @@
+{
+  "current_project": "",
+  "last_activity": "",
+  "pending_task": "",
+  "last_used_apps": [
+    {
+      "app": "chrome https://www.spotify.com",
+      "time": "2026-08-30 12:53:48"
+    },
+    {
+      "app": "chrome https://www.spotify.com/",
+      "time": "2026-08-30 12:54:02"
+    },
+    {
+      "app": "chrome https://www.spotify.com/",
+      "time": "2026-08-30 12:54:11"
+    },
+    {
+      "app": "chrome https://www.spotify.com/",
+      "time": "2026-08-30 12:54:20"
+    },
+    {
+      "app": "chrome https://www.spotify.com",
+      "time": "2026-08-30 15:10:17"
+    },
+    {
+      "app": "chrome https://www.google.com/search?q=black+holes",
+      "time": "2026-08-30 16:58:21"
+    }
+  ],
+  "last_commands": [
+    {
+      "cmd": "type: news",
+      "time": "2026-08-30 16:07:20"
+    },
+    {
+      "cmd": "type: Python tutorial",
+      "time": "2026-08-30 16:11:30"
+    },
+    {
+      "cmd": "type: Python tutorial",
+      "time": "2026-08-30 16:49:37"
+    },
+    {
+      "cmd": "type: Python tutorial",
+      "time": "2026-08-30 16:49:45"
+    },
+    {
+      "cmd": "type: Python tutorial",
+      "time": "2026-08-30 16:49:52"
+    },
+    {
+      "cmd": "ask: Which file would you like me to select?",
+      "time": "2026-09-05 02:02:55"
+    },
+    {
+      "cmd": "wait: 3s",
+      "time": "2026-09-05 02:03:17"
+    },
+    {
+      "cmd": "wait: 3s",
+      "time": "2026-09-05 02:03:27"
+    },
+    {
+      "cmd": "wait: 3s",
+      "time": "2026-09-05 02:03:38"
+    }
+  ],
+  "last_files": []
+}

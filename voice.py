@@ -53,7 +53,7 @@ def listen(idle_timeout=8):
     sample_rate = 16000
     audio_chunks = []
 
-    silence_limit = 1.5
+    silence_limit = 0.8
     silence_count = 0
 
     chunk_duration = 0.1
@@ -79,8 +79,11 @@ def listen(idle_timeout=8):
             audio = np.squeeze(audio)
             volume = np.max(np.abs(audio))
 
-            if volume > 0.02:
+            # Sensitive threshold (0.008) so normal distance/speaking volume is caught
+            # Whisper's VAD filter handles cleaning up any background noise during transcribe
+            if volume > 0.008:
                 if not speaking:
+                    print("[Voice detected — recording speech...]")
                     speech_started_time = time.time()
                 speaking = True
                 silence_count = 0
@@ -95,9 +98,8 @@ def listen(idle_timeout=8):
 
             else:
                 # User hasn't started speaking yet
-                # If idle for too long, give up and return "" so the caller knows to go back to sleep
                 if time.time() - start_time > idle_timeout:
-                    print("No speech detected, going back to sleep...")
+                    print("[No speech detected within window — going to sleep...]")
                     return ""
 
             if time.time() - start_time > 30:
@@ -118,14 +120,16 @@ def listen(idle_timeout=8):
         detected_lang = "en"
 
     # Step 2: Transcribe with the explicitly detected language
-    # This is much more accurate than leaving language=None (auto-detect often picks English)
+    # beam_size=1 (greedy) is 2-3x faster on CUDA with equal conversational accuracy
     segments, info = model.transcribe(
         audio,
         language=detected_lang,
-        beam_size=5,
+        initial_prompt="Jarvis, Hindi songs, Bollywood, Kesariya, Apna Bana Le, Arijit Singh, Spotify, PowerPoint, assignment, PDF, solutions",
+        beam_size=1,
+        best_of=1,
         vad_filter=True,
         vad_parameters=dict(
-            min_silence_duration_ms=500,
+            min_silence_duration_ms=400,
         ),
         condition_on_previous_text=False,
         temperature=0,

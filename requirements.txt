@@ -1,0 +1,29 @@
+# ══════════════════════════════════════════════════════════════
+# JARVIS AI V2 — Production Requirements
+# ══════════════════════════════════════════════════════════════
+
+# Speech Recognition & Wake Word Detection
+openwakeword>=0.5.0
+faster-whisper>=1.0.0
+sounddevice>=0.4.6
+numpy>=1.24.0
+
+# Speech Synthesis (TTS)
+edge-tts>=7.0.0
+gTTS>=2.5.0
+pygame-ce>=2.5.0
+
+# LLM & REST Networking
+requests>=2.31.0
+
+# Computer Vision & GUI Automation Agent
+pyautogui>=0.9.54
+pillow>=10.0.0
+pyperclip>=1.8.2
+
+# Hardware Diagnostics & Telemetry
+psutil>=5.9.0
+
+pyttsx3>=0.0.0
+pycaw>=0.0.0
+comtypes>=0.0.0

@@ -1,29 +1,67 @@
 {
     "personal": {
-        "name": "Rudransh",
-        "birthday": "18 May"
+        "name": {
+            "value": "Rudransh",
+            "updated_at": "2026-08-30 01:57:51"
+        },
+        "birthday": {
+            "value": "18 May",
+            "updated_at": "2026-08-30 01:57:51"
+        },
+        "favourite_sport": {
+            "value": "cricket",
+            "updated_at": "2026-08-30 16:57:33"
+        },
+        "hindi_songs": {
+            "value": "Tu hi re",
+            "updated_at": "2026-08-30 11:26:23"
+        },
+        "interest": {
+            "value": "black hole",
+            "updated_at": "2026-08-30 15:17:19"
+        },
+        "hobbies": {
+            "value": "scholar",
+            "updated_at": "2026-08-30 15:21:41"
+        }
     },
-
     "preferences": {
-        "programming_language": "Python"
+        "programming_language": {
+            "value": "Python",
+            "updated_at": "2026-08-30 01:57:51"
+        },
+        "favourite_music": {
+            "value": "Arijit Singh",
+            "updated_at": "2026-08-30 12:53:02"
+        }
     },
-
     "projects": {
-        "current_project": "Jarvis AI"
+        "current_project": {
+            "value": "Jarvis AI",
+            "updated_at": "2026-08-30 01:57:51"
+        }
     },
-
     "career": {
-        "goal": "become a software engineer"
+        "goal": {
+            "value": "become a software engineer",
+            "updated_at": "2026-08-30 01:57:51"
+        }
     },
-
     "important_dates": {},
-
     "technology": {},
-
     "studies": {},
-
     "notes": [
-        "User is building a personal AI assistant.",
-        "User likes a Jarvis-style personality."
+        {
+            "text": "User is building a personal AI assistant.",
+            "timestamp": "2026-08-30 01:57:51"
+        },
+        {
+            "text": "User likes a Jarvis-style personality.",
+            "timestamp": "2026-08-30 01:57:51"
+        },
+        {
+            "text": "initial_value",
+            "timestamp": "2026-08-30 02:56:34"
+        }
     ]
 }
